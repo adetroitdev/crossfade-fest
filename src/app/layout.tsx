@@ -3,6 +3,7 @@ import Link from "next/link";
 import "@fontsource-variable/big-shoulders-display";
 import "@fontsource-variable/instrument-sans";
 import { SavedProvider } from "@/lib/saved";
+import { ConceptBanner } from "@/components/ConceptBanner";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -24,6 +25,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Skip to content
         </a>
+        <ConceptBanner />
         <SavedProvider>
           <div className="flex-1 flex flex-col">{children}</div>
         </SavedProvider>
